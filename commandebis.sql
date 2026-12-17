@@ -1,0 +1,8 @@
+DROP TABLE IF EXISTS clients;
+DROP TABLE IF EXISTS commande;
+DROP TABLE IF EXISTS vendeur;
+DROP TABLE IF EXISTS proprietaire;
+
+CREATE TABLE commande (
+
+);

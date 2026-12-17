@@ -1,6 +1,7 @@
 DROP TABLE IF EXISTS eleve;
 DROP TABLE IF EXISTS joueur;
----------------------------------------
+DROP TABLE IF EXISTS matiere;
+DROP TABLE IF EXISTS vendeur;
 CREATE TABLE eleve ( 
     nom VARCHAR(255) PRIMARY KEY,
     premom VARCHAR(255) NOT NULL,
@@ -12,7 +13,6 @@ CREATE TABLE eleve (
     CHECK(age >= 18)
 );
 SELECT * FROM eleve;
----------------------------------------
 CREATE TABLE joueur (
     nom VARCHAR(255) PRIMARY KEY,
     prenom VARCHAR(255) NOT NULL,
@@ -21,4 +21,9 @@ CREATE TABLE joueur (
     tel VARCHAR(15)
 );
 SELECT * FROM joueur;
----------------------------------------
+CREATE TABLE matiere (
+    matiereid INT PRIMARY KEY,
+    nom VARCHAR(255) NOT NULL,
+    eleveid INT,
+    FOREIGN KEY(eleveid) REFERENCES eleve
+);
